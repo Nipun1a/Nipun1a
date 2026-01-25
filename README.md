@@ -1,12 +1,5 @@
-🔭 I’m currently working on:
-Interview.AI – An AI-powered platform to revolutionize interview preparation and AI Railway Optimization – Smart AI solutions for efficient railway operations.
-
-🌱 I’m currently learning:
-Advanced Machine Learning & AI Optimization techniques.
-Cloud-native solutions for scaling AI projects.
-
 🤝 I’m looking to collaborate on:
-AI/ML products, Railway Optimization projects, and SaaS-based AI tools.
+AI/ML products, and SaaS-based AI tools.
 
 👨‍💻 I’m looking for help with:
 Scaling AI models in production.
