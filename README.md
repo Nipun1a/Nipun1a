@@ -11,7 +11,7 @@ AI, Machine Learning, Cloud Infrastructure, Optimization Algorithms.
 📫 How to reach me:
 nipun7abc@gmail.com
 
-portfolio:https://portfolio-zeta-mocha-76.vercel.app/hero
+portfolio:https://portfolio-zeta-mocha-76.vercel.app
 
 😎 Pronouns: He/Him
 ⚡ Fun fact: I love building AI systems that solve real-world problems efficiently.
